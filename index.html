@@ -1,0 +1,206 @@
+# Aplicativo HTML - Cantina Italiana
+
+```html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cantina Bella Itália</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+
+        header {
+            background-color: #8B0000;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 40px;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        nav {
+            background-color: #006400;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .container {
+            width: 90%;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .banner img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 3px 3px 12px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            color: #8B0000;
+            margin-top: 40px;
+            text-shadow: 1px 1px 3px gray;
+        }
+
+        .produtos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 20px;
+            padding: 15px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 15px;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            color: #006400;
+        }
+
+        .servicos {
+            background-color: white;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+            line-height: 1.8;
+        }
+
+        footer {
+            background-color: #8B0000;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Cantina Bella Itália</h1>
+    <p>Massas, pizzas e sabores tradicionais italianos</p>
+</header>
+
+<nav>
+    <a href="#">Início</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#contato">Contato</a>
+</nav>
+
+<div class="container">
+
+    <div class="banner">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=1200&auto=format&fit=crop" alt="Pizza Italiana">
+    </div>
+
+    <h2 id="produtos">Nossos Produtos</h2>
+
+    <div class="produtos">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?q=80&w=1200&auto=format&fit=crop" alt="Pizza">
+            <h3>Pizza Italiana</h3>
+            <p>Pizza artesanal com ingredientes frescos e massa italiana.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?q=80&w=1200&auto=format&fit=crop" alt="Macarrão">
+            <h3>Macarronada</h3>
+            <p>Massas especiais com molho caseiro tradicional.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1611270634834-f8d4c6a1d4b8?q=80&w=1200&auto=format&fit=crop" alt="Lasanha">
+            <h3>Lasanha</h3>
+            <p>Lasanha recheada com queijo, carne e molho italiano.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop" alt="Sobremesa">
+            <h3>Sobremesas</h3>
+            <p>Tiramisù, pudins e doces típicos italianos.</p>
+        </div>
+
+    </div>
+
+    <h2 id="servicos">Nossos Serviços</h2>
+
+    <div class="servicos">
+        <ul>
+            <li>Atendimento presencial</li>
+            <li>Delivery rápido</li>
+            <li>Reservas para eventos</li>
+            <li>Buffet italiano</li>
+            <li>Encomendas para festas</li>
+            <li>Espaço climatizado para famílias</li>
+        </ul>
+    </div>
+
+    <h2 id="contato">Contato</h2>
+
+    <div class="servicos">
+        <p><strong>Telefone:</strong> (83) 99999-9999</p>
+        <p><strong>Email:</strong> contato@cantinabella.com</p>
+        <p><strong>Endereço:</strong> João Pessoa - PB</p>
+    </div>
+
+</div>
+
+<footer>
+    FRANKLIN F. DA SILVA
+</footer>
+
+</body>
+</html>
+```
+
+## Como salvar
+
+1. Abra o Bloco de Notas.
+2. Cole o código.
+3. Clique em Arquivo → Salvar como.
+4. Salve com o nome:
+
+```html
+cantina.html
+```
+
+5. Em “Tipo”, escolha:
+
+```html
+Todos os arquivos
+```
+
+6. Abra o arquivo no navegador.
